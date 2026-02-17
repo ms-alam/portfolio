@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Scroll Progress Bar -->
+    <div class="progress-container">
+        <div class="progress-bar" id="myBar"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="#home" class="logo">SHAHNAWAZ</a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="theme-toggle">
+                <i class="fas fa-moon"></i>
+            </div>
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container hero-content reveal">
+            <h1>Hi, I'm <span class="highlight">Shahnawaz</span></h1>
+            <p>A Professional Computer Technician specializing in hardware repair and network solutions.</p>
+            <div class="hero-btns">
+                <a href="#projects" class="btn btn-primary">View Work</a>
+                <a href="#" class="btn btn-secondary hire-me-btn">Hire Me</a>
+                <a href="resume.pdf" class="btn btn-secondary" download>Download Resume <i class="fas fa-download"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title reveal">About Me</h2>
+            <div class="about-content reveal">
+                <div class="about-text">
+                    <p>I am a dedicated computer technician with extensive experience in hardware diagnostics, system maintenance, and network configuration. I enjoy troubleshooting complex technical issues and optimizing systems for peak performance.</p>
+                    <p>When I'm not working on computers, you can find me hiking, reading sci-fi novels, or experimenting with new IoT devices.</p>
+                </div>
+                <div class="skills">
+                    <h3>Technical Skills</h3>
+                    <div class="skill-tags">
+                        <span>Hardware Repair</span>
+                        <span>Network Setup</span>
+                        <span>Windows & Linux</span>
+                        <span>System Admin</span>
+                        <span>Data Recovery</span>
+                        <span>Virus Removal</span>
+                    </div>
+                    <div class="skill-bars">
+                        <div class="bar-item">
+                            <div class="bar-info">
+                                <span>Hardware Diagnostics</span>
+                                <span>95%</span>
+                            </div>
+                            <div class="bar-track">
+                                <div class="bar-fill" data-width="95%"></div>
+                            </div>
+                        </div>
+                        <div class="bar-item">
+                            <div class="bar-info">
+                                <span>Network Configuration</span>
+                                <span>85%</span>
+                            </div>
+                            <div class="bar-track">
+                                <div class="bar-fill" data-width="85%"></div>
+                            </div>
+                        </div>
+                        <div class="bar-item">
+                            <div class="bar-info">
+                                <span>System Administration</span>
+                                <span>75%</span>
+                            </div>
+                            <div class="bar-track">
+                                <div class="bar-fill" data-width="75%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section bg-light">
+        <div class="container">
+            <h2 class="section-title reveal">Services & Pricing</h2>
+            <div class="services-grid reveal">
+                <div class="service-card">
+                    <i class="fas fa-tools service-icon"></i>
+                    <h3>Hardware Repair</h3>
+                    <p>Diagnosis and repair of desktops, laptops, and peripherals.</p>
+                    <span class="price">Starting at ₹350</span>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-shield-virus service-icon"></i>
+                    <h3>Virus Removal</h3>
+                    <p>Complete system scan, malware removal, and security setup.</p>
+                    <span class="price">₹500 Flat Rate</span>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-wifi service-icon"></i>
+                    <h3>Network Setup</h3>
+                    <p>Home or office Wi-Fi optimization and LAN configuration.</p>
+                    <span class="price">₹300 / hour</span>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-hdd service-icon"></i>
+                    <h3>Data Recovery</h3>
+                    <p>Recover lost files from damaged or corrupted drives.</p>
+                    <span class="price">Starting at ₹1000</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+        <div class="container">
+            <h2 class="section-title reveal">My Projects</h2>
+            <div class="projects-grid reveal">
+                <!-- Project Card 1 -->
+                <div class="project-card">
+                    <div class="card-image" style="background-color: #ddd; height: 200px;">
+                        <!-- Replace with actual image -->
+                        <img src="https://source.unsplash.com/random/400x200/?gaming-pc" alt="Custom PC Build">
+                    </div>
+                    <div class="card-info">
+                        <h3>Custom PC Builds</h3>
+                        <p>Assembled high-performance workstations and gaming rigs tailored to specific client requirements.</p>
+                        <a href="#" class="btn-link">View Details <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <!-- Project Card 2 -->
+                <div class="project-card">
+                    <div class="card-image" style="background-color: #ddd; height: 200px;">
+                         <img src="https://source.unsplash.com/random/400x200/?server-room" alt="Office Network Setup">
+                    </div>
+                    <div class="card-info">
+                        <h3>Office Network Setup</h3>
+                        <p>Designed and implemented secure LAN/WAN infrastructure for small to medium-sized businesses.</p>
+                        <a href="#" class="btn-link">View Details <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <!-- Project Card 3 -->
+                <div class="project-card">
+                    <div class="card-image" style="background-color: #ddd; height: 200px;">
+                         <img src="https://source.unsplash.com/random/400x200/?hard-drive" alt="Data Recovery">
+                    </div>
+                    <div class="card-info">
+                        <h3>Data Recovery & Optimization</h3>
+                        <p>Successfully retrieved critical data from failing drives and optimized legacy systems for speed.</p>
+                        <a href="#" class="btn-link">View Details <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="section bg-light">
+        <div class="container">
+            <h2 class="section-title reveal">Client Testimonials</h2>
+            <div class="carousel-container reveal">
+                <div class="carousel-slide active">
+                    <p class="testimonial-text">"Shahnawaz fixed my laptop in record time. The service was professional and affordable. Highly recommended!"</p>
+                    <h4 class="client-name">- Monika Choudhary, Graphic Designer</h4>
+                </div>
+                <div class="carousel-slide">
+                    <p class="testimonial-text">"Excellent network setup for our small office. We haven't had a single connection issue since."</p>
+                    <h4 class="client-name">- Md Rashid, Law Firm Manager</h4>
+                </div>
+                <div class="carousel-slide">
+                    <p class="testimonial-text">"I thought I lost all my family photos when my drive failed. Shahnawaz recovered everything. A lifesaver!"</p>
+                    <h4 class="client-name">- Shahil Mallik, Photographer</h4>
+                </div>
+                <button class="carousel-btn prev-btn"><i class="fas fa-chevron-left"></i></button>
+                <button class="carousel-btn next-btn"><i class="fas fa-chevron-right"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <div class="container">
+            <h2 class="section-title reveal">Get In Touch</h2>
+            <div class="contact-wrapper reveal">
+                <div class="contact-info">
+                    <h3>Let's Talk</h3>
+                    <p>I'm currently open to new opportunities. Whether you have a question or just want to say hi, I'll try my best to get back to you!</p>
+                    
+                    <div class="info-item">
+                        <div class="icon-box"><i class="fas fa-envelope"></i></div>
+                        <div>
+                            <h4>Email</h4>
+                            <p>m.s.alam1430@gmail.com</p>
+                        </div>
+                    </div>
+                    
+                    <div class="info-item">
+                        <div class="icon-box"><i class="fas fa-phone"></i></div>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>+91 9162972339</p>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <div class="icon-box"><i class="fas fa-map-marker-alt"></i></div>
+                        <div>
+                            <h4>Location</h4>
+                            <p>Darbhanga Bihar, India (847121)</p>
+                        </div>
+                    </div>
+
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-github"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                    </div>
+                </div>
+
+                <form class="contact-form">
+                    <div class="form-group">
+                        <input type="text" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" placeholder="Subject" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="Message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-newsletter">
+                <h3>Subscribe to my Newsletter</h3>
+                <p>Get the latest updates on tech trends, hardware tips, and my projects.</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Enter your email address" required>
+                    <button type="submit" class="btn btn-primary">Subscribe</button>
+                </form>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2020 Shahnawaz. Built with HTML, CSS & JS.</p>
+            </div>
+        </div>
+    </footer>
+
+    <a href="#home" class="back-to-top"><i class="fas fa-chevron-up"></i></a>
+
+    <!-- WhatsApp Chat Button -->
+    <a href="https://wa.me/919162972339" class="whatsapp-btn" target="_blank"><i class="fab fa-whatsapp"></i></a>
+
+    <!-- Hire Me Modal -->
+    <div id="hireModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2>Hire Me</h2>
+            <p>I am available for freelance work and full-time opportunities.</p>
+            <form class="hire-form">
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Your Email" required>
+                <select>
+                    <option value="">Select Service</option>
+                    <option value="hardware">Hardware Repair</option>
+                    <option value="network">Network Setup</option>
+                    <option value="recovery">Data Recovery</option>
+                    <option value="other">Other</option>
+                </select>
+                <textarea placeholder="Project Details" rows="4"></textarea>
+                <button type="submit" class="btn btn-primary">Send Request</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
